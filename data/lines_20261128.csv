@@ -526,3 +526,31 @@ ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,
 2026-11-28T16:20:16Z,20261128,VMI,VMI Keydets,VMI,Richmond,Richmond Spiders,Richmond,2026-11-28T23:00:00Z,Draft Kings,149.5,-14.5
 2026-11-28T16:20:16Z,20261128,Bethune-Cookman,Bethune-Cookman Wildcats,Bethune,San Francisco,San Francisco Dons,San Francisco,2026-11-29T00:00:00Z,Draft Kings,147.5,-9.5
 2026-11-28T16:20:16Z,20261128,South Carolina State,South Carolina State Bulldogs,SC State,Duquesne,Duquesne Dukes,Duquesne,2026-11-29T00:30:00Z,Draft Kings,141.5,-17.5
+2026-11-28T16:40:15Z,20261128,Siena,Siena Saints,Siena,Seton Hall,Seton Hall Pirates,Seton Hall,2026-11-28T17:00:00Z,DraftKings,157.5,-15.5
+2026-11-28T16:40:15Z,20261128,St. Thomas,St. Thomas Tommies,St Thomas,Princeton,Princeton Tigers,Princeton,2026-11-28T17:00:00Z,DraftKings,144.5,2.5
+2026-11-28T16:40:15Z,20261128,Elon,Elon Phoenix,Elon,NC State,NC State Wolfpack,NC State,2026-11-28T17:00:00Z,DraftKings,149.5,-19.5
+2026-11-28T16:40:15Z,20261128,Robert Morris,Robert Morris Colonials,Robert Morris,Northern Iowa,Northern Iowa Panthers,Northern Iowa,2026-11-28T18:00:00Z,DraftKings,147.5,-6.5
+2026-11-28T16:40:15Z,20261128,Wofford,Wofford Terriers,Wofford,Purdue Fort Wayne,Purdue Fort Wayne Mastodons,Purdue FW,2026-11-28T18:00:00Z,DraftKings,154.5,-2.5
+2026-11-28T16:40:15Z,20261128,Hampton,Hampton Pirates,Hampton,Radford,Radford Highlanders,Radford,2026-11-28T18:00:00Z,DraftKings,132.5,-2.5
+2026-11-28T16:40:15Z,20261128,Vermont,Vermont Catamounts,Vermont,Colgate,Colgate Raiders,Colgate,2026-11-28T18:00:00Z,DraftKings,141.5,-3.5
+2026-11-28T16:40:15Z,20261128,Alcorn State,Alcorn State Braves,Alcorn St,Georgia Tech,Georgia Tech Yellow Jackets,Georgia Tech,2026-11-28T18:00:00Z,DraftKings,162.5,-27.5
+2026-11-28T16:40:15Z,20261128,North Carolina Central,North Carolina Central Eagles,NC Central,Gardner-Webb,Gardner-Webb Runnin' Bulldogs,Gardner-Webb,2026-11-28T18:00:00Z,DraftKings,135.5,-2.5
+2026-11-28T16:40:15Z,20261128,Lehigh,Lehigh Mountain Hawks,Lehigh,Pepperdine,Pepperdine Waves,Pepperdine,2026-11-28T18:30:00Z,DraftKings,145.5,-10.5
+2026-11-28T16:40:15Z,20261128,Manhattan,Manhattan Jaspers,Manhattan,Morgan State,Morgan State Bears,Morgan St,2026-11-28T19:00:00Z,DraftKings,149.5,-2.5
+2026-11-28T16:40:15Z,20261128,North Florida,North Florida Ospreys,North Florida,Columbia,Columbia Lions,Columbia,2026-11-28T19:00:00Z,DraftKings,156.5,-12.5
+2026-11-28T16:40:15Z,20261128,Central Connecticut,Central Connecticut Blue Devils,C Connecticut,Navy,Navy Midshipmen,Navy,2026-11-28T19:00:00Z,DraftKings,126.5,1.5
+2026-11-28T16:40:15Z,20261128,Delaware State,Delaware State Hornets,Delaware St,North Carolina A&T,North Carolina A&T Aggies,NC A&T,2026-11-28T19:00:00Z,DraftKings,140.5,-10.5
+2026-11-28T16:40:15Z,20261128,Georgia Southern,Georgia Southern Eagles,GA Southern,UNC Asheville,UNC Asheville Bulldogs,UNC Asheville,2026-11-28T19:00:00Z,DraftKings,157.5,1.5
+2026-11-28T16:40:15Z,20261128,Troy,Troy Trojans,Troy,Chattanooga,Chattanooga Mocs,Chattanooga,2026-11-28T19:00:00Z,DraftKings,146.5,-5.5
+2026-11-28T16:40:15Z,20261128,East Texas A&M,East Texas A&M Lions,East Texas A&M,Marshall,Marshall Thundering Herd,Marshall,2026-11-28T19:00:00Z,DraftKings,145.5,-6.5
+2026-11-28T16:40:15Z,20261128,Prairie View A&M,Prairie View A&M Panthers,Prairie View,Iowa,Iowa Hawkeyes,Iowa,2026-11-28T19:00:00Z,DraftKings,137.5,-33.5
+2026-11-28T16:40:15Z,20261128,The Citadel,The Citadel Bulldogs,The Citadel,High Point,High Point Panthers,High Point,2026-11-28T19:00:00Z,DraftKings,143.5,-25.5
+2026-11-28T16:40:15Z,20261128,Sacramento State,Sacramento State Hornets,Sacramento St,Presbyterian,Presbyterian Blue Hose,Presbyterian,2026-11-28T19:00:00Z,DraftKings,156.5,-2.5
+2026-11-28T16:40:15Z,20261128,Marist,Marist Red Foxes,Marist,George Mason,George Mason Patriots,George Mason,2026-11-28T19:00:00Z,DraftKings,130.5,-21.5
+2026-11-28T16:40:15Z,20261128,Le Moyne,Le Moyne Dolphins,Le Moyne,Niagara,Niagara Purple Eagles,Niagara,2026-11-28T19:00:00Z,DraftKings,145.5,1.5
+2026-11-28T16:40:15Z,20261128,Chicago State,Chicago State Cougars,Chicago St,Bradley,Bradley Braves,Bradley,2026-11-28T19:00:00Z,DraftKings,130.5,-13.5
+2026-11-28T16:40:15Z,20261128,Fordham,Fordham Rams,Fordham,Harvard,Harvard Crimson,Harvard,2026-11-28T19:00:00Z,DraftKings,140.5,1.5
+2026-11-28T16:40:15Z,20261128,Ball State,Ball State Cardinals,Ball State,Southern Indiana,Southern Indiana Screaming Eagles,S Indiana,2026-11-28T19:00:00Z,DraftKings,138.5,2.5
+2026-11-28T16:40:15Z,20261128,UT Rio Grande Valley,UT Rio Grande Valley Vaqueros,UT Rio Grande,UNLV,UNLV Rebels,UNLV,2026-11-28T20:00:00Z,DraftKings,150.5,-10.5
+2026-11-28T16:40:15Z,20261128,UMass Lowell,UMass Lowell River Hawks,UMass Lowell,American University,American University Eagles,American,2026-11-28T21:00:00Z,DraftKings,143.5,-4.5
+2026-11-28T16:40:15Z,20261128,Morehead State,Morehead State Eagles,Morehead St,Charleston Southern,Charleston Southern Buccaneers,Charleston So,2026-11-29T00:00:00Z,DraftKings,149.5,-2.5
