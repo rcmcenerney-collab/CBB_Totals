@@ -230,3 +230,35 @@ ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,
 2026-12-05T01:20:15Z,20261205,Kansas City,Kansas City Roos,Kansas City,Duquesne,Duquesne Dukes,Duquesne,2026-12-06T00:00:00Z,Draft Kings,140.5,-10.5
 2026-12-05T01:20:15Z,20261205,South Dakota State,South Dakota State Jackrabbits,S Dakota St,Abilene Christian,Abilene Christian Wildcats,Abilene Chrstn,2026-12-06T00:00:00Z,Draft Kings,145.5,-2.5
 2026-12-05T01:20:15Z,20261205,Xavier,Xavier Musketeers,Xavier,Cincinnati,Cincinnati Bearcats,Cincinnati,2026-12-06T01:00:00Z,Draft Kings,152.5,-4.5
+2026-12-05T01:40:14Z,20261205,Florida Atlantic,Florida Atlantic Owls,FAU,St. Bonaventure,St. Bonaventure Bonnies,St Bonaventure,2026-12-05T17:30:00Z,DraftKings,150.5,-7.5
+2026-12-05T01:40:14Z,20261205,Stony Brook,Stony Brook Seawolves,Stony Brook,Maine,Maine Black Bears,Maine,2026-12-05T18:00:00Z,DraftKings,135.5,5.5
+2026-12-05T01:40:14Z,20261205,Queens University,Queens University Royals,Queens,Gardner-Webb,Gardner-Webb Runnin' Bulldogs,Gardner-Webb,2026-12-05T18:00:00Z,DraftKings,159.5,9.5
+2026-12-05T01:40:14Z,20261205,North Carolina A&T,North Carolina A&T Aggies,NC A&T,Maryland Eastern Shore,Maryland Eastern Shore Hawks,MD Eastern,2026-12-05T19:00:00Z,DraftKings,133.5,4.5
+2026-12-05T01:40:14Z,20261205,Eastern Illinois,Eastern Illinois Panthers,E Illinois,Bellarmine,Bellarmine Knights,Bellarmine,2026-12-05T19:00:00Z,DraftKings,131.5,-11.5
+2026-12-05T01:40:14Z,20261205,UMBC,UMBC Retrievers,UMBC,Delaware State,Delaware State Hornets,Delaware St,2026-12-05T19:00:00Z,DraftKings,141.5,4.5
+2026-12-05T01:40:14Z,20261205,Presbyterian,Presbyterian Blue Hose,Presbyterian,Morehead State,Morehead State Eagles,Morehead St,2026-12-05T19:00:00Z,DraftKings,144.5,3.5
+2026-12-05T01:40:14Z,20261205,St. Thomas,St. Thomas Tommies,St Thomas,Bucknell,Bucknell Bison,Bucknell,2026-12-05T19:00:00Z,DraftKings,145.5,7.5
+2026-12-05T01:40:14Z,20261205,Incarnate Word,Incarnate Word Cardinals,Incarnate Word,SE Louisiana,SE Louisiana Lions,SE Louisiana,2026-12-05T19:00:00Z,DraftKings,139.5,-6.5
+2026-12-05T01:40:14Z,20261205,Norfolk State,Norfolk State Spartans,Norfolk St,Campbell,Campbell Fighting Camels,Campbell,2026-12-05T19:00:00Z,DraftKings,141.5,-11.5
+2026-12-05T01:40:14Z,20261205,Mercyhurst,Mercyhurst Lakers,Mercyhurst,Morgan State,Morgan State Bears,Morgan St,2026-12-05T19:00:00Z,DraftKings,139.5,3.5
+2026-12-05T01:40:14Z,20261205,Long Island University,Long Island University Sharks,Long Island,George Washington,George Washington Revolutionaries,G Washington,2026-12-05T19:00:00Z,DraftKings,147.5,-20.5
+2026-12-05T01:40:14Z,20261205,Illinois State,Illinois State Redbirds,Illinois St,Chicago State,Chicago State Cougars,Chicago St,2026-12-05T19:00:00Z,DraftKings,137.5,13.5
+2026-12-05T01:40:14Z,20261205,Wright State,Wright State Raiders,Wright St,Green Bay,Green Bay Phoenix,Green Bay,2026-12-05T19:00:00Z,DraftKings,144.5,5.5
+2026-12-05T01:40:14Z,20261205,Georgia State,Georgia State Panthers,Georgia St,UL Monroe,UL Monroe Warhawks,UL Monroe,2026-12-05T19:00:00Z,DraftKings,152.5,6.5
+2026-12-05T01:40:14Z,20261205,Western Michigan,Western Michigan Broncos,W Michigan,Bowling Green,Bowling Green Falcons,Bowling Green,2026-12-05T19:00:00Z,DraftKings,144.5,1.5
+2026-12-05T01:40:14Z,20261205,Southern,Southern Jaguars,Southern,Fresno State,Fresno State Bulldogs,Fresno St,2026-12-05T19:30:00Z,DraftKings,152.5,-10.5
+2026-12-05T01:40:14Z,20261205,UTSA,UTSA Roadrunners,UTSA,South Alabama,South Alabama Jaguars,South Alabama,2026-12-05T20:00:00Z,DraftKings,145.5,-5.5
+2026-12-05T01:40:14Z,20261205,Winthrop,Winthrop Eagles,Winthrop,Coastal Carolina,Coastal Carolina Chanticleers,Coastal,2026-12-05T20:00:00Z,DraftKings,156.5,-4.5
+2026-12-05T01:40:14Z,20261205,Florida International,Florida International Panthers,FIU,Jacksonville,Jacksonville Dolphins,Jacksonville,2026-12-05T20:00:00Z,DraftKings,156.5,2.5
+2026-12-05T01:40:14Z,20261205,Oral Roberts,Oral Roberts Golden Eagles,Oral Roberts,Arkansas,Arkansas Razorbacks,Arkansas,2026-12-05T21:00:00Z,DraftKings,151.5,-23.5
+2026-12-05T01:40:14Z,20261205,Texas A&M-Corpus Christi,Texas A&M-Corpus Christi Islanders,Texas A&M-CC,Nicholls,Nicholls Colonels,Nicholls,2026-12-05T21:00:00Z,DraftKings,138.5,-1.5
+2026-12-05T01:40:14Z,20261205,New Hampshire,New Hampshire Wildcats,New Hampshire,Boston University,Boston University Terriers,Boston U,2026-12-05T21:30:00Z,DraftKings,134.5,-9.5
+2026-12-05T01:40:14Z,20261205,Stetson,Stetson Hatters,Stetson,Miami,Miami Hurricanes,Miami,2026-12-05T22:00:00Z,DraftKings,151.5,-35.5
+2026-12-05T01:40:14Z,20261205,Houston Christian,Houston Christian Huskies,Hou Christian,McNeese,McNeese Cowboys,McNeese,2026-12-05T22:00:00Z,DraftKings,142.5,-8.5
+2026-12-05T01:40:14Z,20261205,Tennessee State,Tennessee State Tigers,Tennessee St,Florida A&M,Florida A&M Rattlers,Florida A&M,2026-12-05T23:00:00Z,DraftKings,149.5,16.5
+2026-12-05T01:40:14Z,20261205,Valparaiso,Valparaiso Beacons,Valparaiso,UNC Wilmington,UNC Wilmington Seahawks,UNC Wilmington,2026-12-06T00:00:00Z,DraftKings,154.5,-6.5
+2026-12-05T01:40:14Z,20261205,Bethune-Cookman,Bethune-Cookman Wildcats,Bethune,Marshall,Marshall Thundering Herd,Marshall,2026-12-06T00:00:00Z,DraftKings,151.5,-6.5
+2026-12-05T01:40:14Z,20261205,Boise State,Boise State Broncos,Boise St,Wichita State,Wichita State Shockers,Wichita St,2026-12-06T00:00:00Z,DraftKings,160.5,-6.5
+2026-12-05T01:40:14Z,20261205,Army,Army Black Knights,Army,UAlbany,UAlbany Great Danes,UAlbany,2026-12-06T00:00:00Z,DraftKings,140.5,-3.5
+2026-12-05T01:40:14Z,20261205,Florida Gulf Coast,Florida Gulf Coast Eagles,FGCU,Pepperdine,Pepperdine Waves,Pepperdine,2026-12-06T01:00:00Z,DraftKings,152.5,-9.5
+2026-12-05T01:40:14Z,20261205,Santa Clara,Santa Clara Broncos,Santa Clara,Grand Canyon,Grand Canyon Lopes,Grand Canyon,2026-12-06T01:00:00Z,DraftKings,164.5,-7.5
