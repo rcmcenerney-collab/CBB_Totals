@@ -1,3 +1,6 @@
 ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,provider,total,spread
 2026-12-05T19:40:15Z,20261206,Kansas,Kansas Jayhawks,Kansas,Missouri,Missouri Tigers,Missouri,2026-12-06T22:00:00Z,Draft Kings,154.5,5.5
 2026-12-05T19:40:15Z,20261206,NC State,NC State Wolfpack,NC State,Tennessee,Tennessee Volunteers,Tennessee,2026-12-07T00:00:00Z,Draft Kings,146.5,-3.5
+2026-12-05T20:00:22Z,20261206,Maryland,Maryland Terrapins,Maryland,Ohio State,Ohio State Buckeyes,Ohio State,2026-12-06T17:00:00Z,DraftKings,155.5,-7.5
+2026-12-05T20:00:22Z,20261206,Butler,Butler Bulldogs,Butler,North Carolina,North Carolina Tar Heels,North Carolina,2026-12-06T20:00:00Z,DraftKings,157.5,-6.5
+2026-12-05T20:00:22Z,20261206,Vanderbilt,Vanderbilt Commodores,Vanderbilt,California,California Golden Bears,California,2026-12-07T01:00:00Z,DraftKings,150.5,9.5
