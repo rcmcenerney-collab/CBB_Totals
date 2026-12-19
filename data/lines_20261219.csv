@@ -521,3 +521,35 @@ ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,
 2026-12-19T16:20:20Z,20261219,Lafayette,Lafayette Leopards,Lafayette,Penn State,Penn State Nittany Lions,Penn State,2026-12-19T19:30:00Z,DraftKings,151.5,-13.5
 2026-12-19T16:20:20Z,20261219,Morgan State,Morgan State Bears,Morgan St,Longwood,Longwood Lancers,Longwood,2026-12-19T20:00:00Z,DraftKings,162.5,-13.5
 2026-12-19T16:20:20Z,20261219,James Madison,James Madison Dukes,James Madison,Southern Miss,Southern Miss Golden Eagles,Southern Miss,2026-12-19T20:00:00Z,DraftKings,150.5,2.5
+2026-12-19T16:40:21Z,20261219,Kansas,Kansas Jayhawks,Kansas,Ohio State,Ohio State Buckeyes,Ohio State,2026-12-19T17:00:00Z,DraftKings,160.5,5.5
+2026-12-19T16:40:21Z,20261219,Seton Hall,Seton Hall Pirates,Seton Hall,Georgetown,Georgetown Hoyas,Georgetown,2026-12-19T17:00:00Z,DraftKings,142.5,-2.5
+2026-12-19T16:40:21Z,20261219,Chicago State,Chicago State Cougars,Chicago St,South Dakota,South Dakota Coyotes,South Dakota,2026-12-19T17:00:00Z,DraftKings,142.5,-8.5
+2026-12-19T16:40:21Z,20261219,Mercyhurst,Mercyhurst Lakers,Mercyhurst,St. Bonaventure,St. Bonaventure Bonnies,St Bonaventure,2026-12-19T17:00:00Z,DraftKings,133.5,-13.5
+2026-12-19T16:40:21Z,20261219,Providence,Providence Friars,Providence,Syracuse,Syracuse Orange,Syracuse,2026-12-19T17:00:00Z,DraftKings,142.5,4.5
+2026-12-19T16:40:21Z,20261219,Murray State,Murray State Racers,Murray St,Indiana State,Indiana State Sycamores,Indiana St,2026-12-19T18:00:00Z,DraftKings,154.5,16.5
+2026-12-19T16:40:21Z,20261219,Monmouth,Monmouth Hawks,Monmouth,Pennsylvania,Pennsylvania Quakers,Penn,2026-12-19T18:00:00Z,DraftKings,150.5,-7.5
+2026-12-19T16:40:21Z,20261219,Rhode Island,Rhode Island Rams,Rhode Island,Northeastern,Northeastern Huskies,Northeastern,2026-12-19T18:00:00Z,DraftKings,147.5,3.5
+2026-12-19T16:40:21Z,20261219,South Carolina,South Carolina Gamecocks,South Carolina,Maryland,Maryland Terrapins,Maryland,2026-12-19T18:00:00Z,DraftKings,140.5,-4.5
+2026-12-19T16:40:21Z,20261219,Tennessee Tech,Tennessee Tech Golden Eagles,Tennessee Tech,The Citadel,The Citadel Bulldogs,The Citadel,2026-12-19T18:00:00Z,DraftKings,162.5,14.5
+2026-12-19T16:40:21Z,20261219,Stonehill,Stonehill Skyhawks,Stonehill,Massachusetts,Massachusetts Minutemen,UMass,2026-12-19T18:00:00Z,DraftKings,142.5,-13.5
+2026-12-19T16:40:21Z,20261219,Ball State,Ball State Cardinals,Ball State,Miami (OH),Miami (OH) RedHawks,Miami OH,2026-12-19T18:00:00Z,DraftKings,153.5,-12.5
+2026-12-19T16:40:21Z,20261219,Eastern Michigan,Eastern Michigan Eagles,E Michigan,Louisville,Louisville Cardinals,Louisville,2026-12-19T18:30:00Z,DraftKings,139.5,-23.5
+2026-12-19T16:40:21Z,20261219,Wright State,Wright State Raiders,Wright St,Temple,Temple Owls,Temple,2026-12-19T19:00:00Z,DraftKings,151.5,-1.5
+2026-12-19T16:40:21Z,20261219,Maryland Eastern Shore,Maryland Eastern Shore Hawks,MD Eastern,Hampton,Hampton Pirates,Hampton,2026-12-19T19:00:00Z,DraftKings,126.5,-13.5
+2026-12-19T16:40:21Z,20261219,Tarleton State,Tarleton State Texans,Tarleton St,Florida Gulf Coast,Florida Gulf Coast Eagles,FGCU,2026-12-19T19:00:00Z,DraftKings,147.5,-3.5
+2026-12-19T16:40:21Z,20261219,Radford,Radford Highlanders,Radford,UNC Wilmington,UNC Wilmington Seahawks,UNC Wilmington,2026-12-19T19:00:00Z,DraftKings,144.5,-10.5
+2026-12-19T16:40:21Z,20261219,Presbyterian,Presbyterian Blue Hose,Presbyterian,Navy,Navy Midshipmen,Navy,2026-12-19T19:00:00Z,DraftKings,133.5,4.5
+2026-12-19T16:40:21Z,20261219,Coppin State,Coppin State Eagles,Coppin St,Saint Joseph's,Saint Joseph's Hawks,Saint Joseph's,2026-12-19T19:00:00Z,DraftKings,136.5,-23.5
+2026-12-19T16:40:21Z,20261219,Kennesaw State,Kennesaw State Owls,Kennesaw St,South Florida,South Florida Bulls,South Florida,2026-12-19T19:00:00Z,DraftKings,163.5,-9.5
+2026-12-19T16:40:21Z,20261219,Abilene Christian,Abilene Christian Wildcats,Abilene Chrstn,Stetson,Stetson Hatters,Stetson,2026-12-19T19:00:00Z,DraftKings,150.5,1.5
+2026-12-19T16:40:21Z,20261219,West Florida,West Florida Argonauts,West Florida,West Georgia,West Georgia Wolves,West Georgia,2026-12-19T19:00:00Z,DraftKings,148.5,-4.5
+2026-12-19T16:40:21Z,20261219,Mercer,Mercer Bears,Mercer,Chattanooga,Chattanooga Mocs,Chattanooga,2026-12-19T19:00:00Z,DraftKings,159.5,-3.5
+2026-12-19T16:40:21Z,20261219,Buffalo,Buffalo Bulls,Buffalo,Ohio,Ohio Bobcats,Ohio,2026-12-19T19:00:00Z,DraftKings,154.5,-5.5
+2026-12-19T16:40:21Z,20261219,Bowling Green,Bowling Green Falcons,Bowling Green,Akron,Akron Zips,Akron,2026-12-19T19:00:00Z,DraftKings,150.5,-8.5
+2026-12-19T16:40:21Z,20261219,Texas Southern,Texas Southern Tigers,Texas Southern,Texas State,Texas State Bobcats,Texas St,2026-12-19T19:30:00Z,DraftKings,146.5,-20.5
+2026-12-19T16:40:21Z,20261219,Lafayette,Lafayette Leopards,Lafayette,Penn State,Penn State Nittany Lions,Penn State,2026-12-19T19:30:00Z,DraftKings,151.5,-13.5
+2026-12-19T16:40:21Z,20261219,North Carolina,North Carolina Tar Heels,North Carolina,Kentucky,Kentucky Wildcats,Kentucky,2026-12-19T19:30:00Z,DraftKings,150.5,-1.5
+2026-12-19T16:40:21Z,20261219,Marshall,Marshall Thundering Herd,Marshall,Louisiana,Louisiana Ragin' Cajuns,Louisiana,2026-12-19T21:00:00Z,DraftKings,132.5,2.5
+2026-12-19T16:40:21Z,20261219,App State,App State Mountaineers,App State,Louisiana Tech,Louisiana Tech Bulldogs,Louisiana Tech,2026-12-19T21:00:00Z,DraftKings,130.5,-2.5
+2026-12-19T16:40:21Z,20261219,Quinnipiac,Quinnipiac Bobcats,Quinnipiac,UCLA,UCLA Bruins,UCLA,2026-12-19T21:30:00Z,DraftKings,145.5,-33.5
+2026-12-19T16:40:21Z,20261219,Morehead State,Morehead State Eagles,Morehead St,UNC Asheville,UNC Asheville Bulldogs,UNC Asheville,2026-12-19T21:30:00Z,DraftKings,143.5,-5.5
