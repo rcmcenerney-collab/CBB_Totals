@@ -1,3 +1,5 @@
 ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,provider,total,spread
 2026-12-30T19:00:32Z,20261231,Marquette,Marquette Golden Eagles,Marquette,Creighton,Creighton Bluejays,Creighton,2026-12-31T22:00:00Z,DraftKings,146.5,1.5
 2026-12-30T19:20:22Z,20261231,UConn,UConn Huskies,UConn,Butler,Butler Bulldogs,Butler,2027-01-01T00:00:00Z,DraftKings,147.5,9.5
+2026-12-30T20:20:22Z,20261231,Marquette,Marquette Golden Eagles,Marquette,Creighton,Creighton Bluejays,Creighton,2026-12-31T22:00:00Z,DraftKings,147.5,-1.5
+2026-12-30T20:20:22Z,20261231,UConn,UConn Huskies,UConn,Butler,Butler Bulldogs,Butler,2027-01-01T00:00:00Z,DraftKings,147.5,8.5
