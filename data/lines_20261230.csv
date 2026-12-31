@@ -707,3 +707,15 @@ ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,
 2026-12-31T00:00:30Z,20261230,Morehead State,Morehead State Eagles,Morehead St,UT Martin,UT Martin Skyhawks,UT Martin,2026-12-31T02:00:00Z,Draft Kings,141.5,-9.5
 2026-12-31T00:00:30Z,20261230,Lindenwood,Lindenwood Lions,Lindenwood,SIU Edwardsville,SIU Edwardsville Cougars,SIUE,2026-12-31T02:00:00Z,Draft Kings,138.5,-5.5
 2026-12-31T00:00:30Z,20261230,East Carolina,East Carolina Pirates,East Carolina,Memphis,Memphis Tigers,Memphis,2026-12-31T02:30:00Z,Draft Kings,156.5,-17.5
+2026-12-31T00:20:35Z,20261230,Duke,Duke Blue Devils,Duke,Georgia Tech,Georgia Tech Yellow Jackets,Georgia Tech,2026-12-31T00:30:00Z,DraftKings,149.5,21.5
+2026-12-31T00:20:35Z,20261230,Tulane,Tulane Green Wave,Tulane,UAB,UAB Blazers,UAB,2026-12-31T00:30:00Z,DraftKings,150.5,-4.5
+2026-12-31T00:20:35Z,20261230,South Florida,South Florida Bulls,South Florida,Tulsa,Tulsa Golden Hurricane,Tulsa,2026-12-31T01:00:00Z,DraftKings,159.5,-4.5
+2026-12-31T00:20:35Z,20261230,VCU,VCU Rams,VCU,St. Bonaventure,St. Bonaventure Bonnies,St Bonaventure,2026-12-31T01:00:00Z,DraftKings,145.5,6.5
+2026-12-31T00:20:35Z,20261230,George Washington,George Washington Revolutionaries,G Washington,Loyola Chicago,Loyola Chicago Ramblers,Loyola Chicago,2026-12-31T01:00:00Z,DraftKings,141.5,4.5
+2026-12-31T00:20:35Z,20261230,Stetson,Stetson Hatters,Stetson,Little Rock,Little Rock Trojans,Little Rock,2026-12-31T01:00:00Z,DraftKings,156.5,-7.5
+2026-12-31T00:20:35Z,20261230,Colorado State,Colorado State Rams,Colorado St,Wisconsin,Wisconsin Badgers,Wisconsin,2026-12-31T01:00:00Z,DraftKings,148.5,-11.5
+2026-12-31T00:20:35Z,20261230,Xavier,Xavier Musketeers,Xavier,Georgetown,Georgetown Hoyas,Georgetown,2026-12-31T01:00:00Z,DraftKings,158.5,1.5
+2026-12-31T00:20:35Z,20261230,Louisville,Louisville Cardinals,Louisville,Virginia Tech,Virginia Tech Hokies,Virginia Tech,2026-12-31T01:00:00Z,DraftKings,146.5,1.5
+2026-12-31T00:20:35Z,20261230,Morehead State,Morehead State Eagles,Morehead St,UT Martin,UT Martin Skyhawks,UT Martin,2026-12-31T02:00:00Z,DraftKings,141.5,-9.5
+2026-12-31T00:20:35Z,20261230,Lindenwood,Lindenwood Lions,Lindenwood,SIU Edwardsville,SIU Edwardsville Cougars,SIUE,2026-12-31T02:00:00Z,DraftKings,138.5,-5.5
+2026-12-31T00:20:35Z,20261230,East Carolina,East Carolina Pirates,East Carolina,Memphis,Memphis Tigers,Memphis,2026-12-31T02:30:00Z,DraftKings,156.5,-17.5
