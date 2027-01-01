@@ -93,3 +93,13 @@ ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,
 2027-01-01T22:00:25Z,20270102,North Carolina,North Carolina Tar Heels,North Carolina,Boston College,Boston College Eagles,Boston College,2027-01-02T21:00:00Z,Draft Kings,144.5,1.5
 2027-01-01T22:00:25Z,20270102,Florida,Florida Gators,Florida,Texas,Texas Longhorns,Texas,2027-01-02T23:00:00Z,Draft Kings,154.5,-2.5
 2027-01-01T22:00:25Z,20270102,San Diego,San Diego Toreros,San Diego,Saint Mary's,Saint Mary's Gaels,Saint Mary's,2027-01-03T03:00:00Z,Draft Kings,152.5,-10.5
+2027-01-01T22:20:28Z,20270102,Kansas State,Kansas State Wildcats,Kansas St,Baylor,Baylor Bears,Baylor,2027-01-02T17:00:00Z,DraftKings,154.5,-15.5
+2027-01-01T22:20:28Z,20270102,Rutgers,Rutgers Scarlet Knights,Rutgers,Purdue,Purdue Boilermakers,Purdue,2027-01-02T17:00:00Z,DraftKings,151.5,-8.5
+2027-01-01T22:20:28Z,20270102,Duquesne,Duquesne Dukes,Duquesne,VCU,VCU Rams,VCU,2027-01-02T17:30:00Z,DraftKings,142.5,-14.5
+2027-01-01T22:20:28Z,20270102,Georgia,Georgia Bulldogs,Georgia,Ole Miss,Ole Miss Rebels,Ole Miss,2027-01-02T18:00:00Z,DraftKings,150.5,-9.5
+2027-01-01T22:20:28Z,20270102,West Virginia,West Virginia Mountaineers,West Virginia,Kansas,Kansas Jayhawks,Kansas,2027-01-02T18:30:00Z,DraftKings,147.5,-8.5
+2027-01-01T22:20:28Z,20270102,USC,USC Trojans,USC,Indiana,Indiana Hoosiers,Indiana,2027-01-02T19:00:00Z,DraftKings,154.5,-6.5
+2027-01-01T22:20:28Z,20270102,Oregon,Oregon Ducks,Oregon,Penn State,Penn State Nittany Lions,Penn State,2027-01-02T19:00:00Z,DraftKings,154.5,2.5
+2027-01-01T22:20:28Z,20270102,Providence,Providence Friars,Providence,DePaul,DePaul Blue Demons,DePaul,2027-01-02T19:00:00Z,DraftKings,139.5,-1.5
+2027-01-01T22:20:28Z,20270102,Michigan State,Michigan State Spartans,Michigan St,Nebraska,Nebraska Cornhuskers,Nebraska,2027-01-02T20:45:00Z,DraftKings,148.5,-3.5
+2027-01-01T22:20:28Z,20270102,Illinois,Illinois Fighting Illini,Illinois,Wisconsin,Wisconsin Badgers,Wisconsin,2027-01-03T01:00:00Z,DraftKings,166.5,13.5
