@@ -316,3 +316,30 @@ ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,
 2027-01-02T02:40:17Z,20270102,Army,Army Black Knights,Army,Loyola Maryland,Loyola Maryland Greyhounds,Loyola MD,2027-01-02T22:00:00Z,DraftKings,137.5,4.5
 2027-01-02T02:40:17Z,20270102,UC Irvine,UC Irvine Anteaters,UC Irvine,Cal State Fullerton,Cal State Fullerton Titans,Fullerton,2027-01-03T00:00:00Z,DraftKings,158.5,2.5
 2027-01-02T02:40:17Z,20270102,Auburn,Auburn Tigers,Auburn,Texas A&M,Texas A&M Aggies,Texas A&M,2027-01-03T01:30:00Z,DraftKings,164.5,-4.5
+2027-01-02T03:00:35Z,20270102,New Hampshire,New Hampshire Wildcats,New Hampshire,UMass Lowell,UMass Lowell River Hawks,UMass Lowell,2027-01-02T17:00:00Z,Draft Kings,139.5,-10.5
+2027-01-02T03:00:35Z,20270102,Duquesne,Duquesne Dukes,Duquesne,VCU,VCU Rams,VCU,2027-01-02T17:30:00Z,Draft Kings,145.5,-14.5
+2027-01-02T03:00:35Z,20270102,Boston University,Boston University Terriers,Boston U,Lehigh,Lehigh Mountain Hawks,Lehigh,2027-01-02T19:00:00Z,Draft Kings,145.5,4.5
+2027-01-02T03:00:35Z,20270102,Holy Cross,Holy Cross Crusaders,Holy Cross,American University,American University Eagles,American,2027-01-02T19:00:00Z,Draft Kings,142.5,-14.5
+2027-01-02T03:00:35Z,20270102,Bucknell,Bucknell Bison,Bucknell,Navy,Navy Midshipmen,Navy,2027-01-02T19:00:00Z,Draft Kings,130.5,-1.5
+2027-01-02T03:00:35Z,20270102,Vermont,Vermont Catamounts,Vermont,Binghamton,Binghamton Bearcats,Binghamton,2027-01-02T19:00:00Z,Draft Kings,136.5,9.5
+2027-01-02T03:00:35Z,20270102,Ohio,Ohio Bobcats,Ohio,Bowling Green,Bowling Green Falcons,Bowling Green,2027-01-02T19:00:00Z,Draft Kings,161.5,-1.5
+2027-01-02T03:00:35Z,20270102,Middle Tennessee,Middle Tennessee Blue Raiders,MTSU,Kennesaw State,Kennesaw State Owls,Kennesaw St,2027-01-02T19:00:00Z,Draft Kings,147.5,-4.5
+2027-01-02T03:00:35Z,20270102,Elon,Elon Phoenix,Elon,William & Mary,William & Mary Tribe,William & Mary,2027-01-02T19:00:00Z,Draft Kings,161.5,-8.5
+2027-01-02T03:00:35Z,20270102,Bethune-Cookman,Bethune-Cookman Wildcats,Bethune,Florida A&M,Florida A&M Rattlers,Florida A&M,2027-01-02T20:30:00Z,Draft Kings,142.5,16.5
+2027-01-02T03:00:35Z,20270102,Mississippi Valley State,Mississippi Valley State Delta Devils,Miss Valley St,Alabama State,Alabama State Hornets,Alabama St,2027-01-02T21:00:00Z,Draft Kings,136.5,-3.5
+2027-01-02T03:00:35Z,20270102,Jackson State,Jackson State Tigers,Jackson St,Alcorn State,Alcorn State Braves,Alcorn St,2027-01-02T21:00:00Z,Draft Kings,154.5,5.5
+2027-01-02T03:00:35Z,20270102,North Carolina,North Carolina Tar Heels,North Carolina,Boston College,Boston College Eagles,Boston College,2027-01-02T21:00:00Z,Draft Kings,144.5,1.5
+2027-01-02T03:00:35Z,20270102,Delaware State,Delaware State Hornets,Delaware St,Coppin State,Coppin State Eagles,Coppin St,2027-01-02T21:30:00Z,Draft Kings,132.5,-1.5
+2027-01-02T03:00:35Z,20270102,Incarnate Word,Incarnate Word Cardinals,Incarnate Word,Houston Christian,Houston Christian Huskies,Hou Christian,2027-01-02T21:30:00Z,Draft Kings,139.5,-7.5
+2027-01-02T03:00:35Z,20270102,Southern,Southern Jaguars,Southern,Texas Southern,Texas Southern Tigers,Texas Southern,2027-01-02T22:00:00Z,Draft Kings,161.5,-2.5
+2027-01-02T03:00:35Z,20270102,Arkansas-Pine Bluff,Arkansas-Pine Bluff Golden Lions,AR-Pine Bluff,Alabama A&M,Alabama A&M Bulldogs,Alabama A&M,2027-01-02T22:00:00Z,Draft Kings,139.5,-14.5
+2027-01-02T03:00:35Z,20270102,North Florida,North Florida Ospreys,North Florida,Tarleton State,Tarleton State Texans,Tarleton St,2027-01-02T22:00:00Z,Draft Kings,158.5,-4.5
+2027-01-02T03:00:35Z,20270102,North Alabama,North Alabama Lions,North Alabama,Lipscomb,Lipscomb Bisons,Lipscomb,2027-01-02T22:00:00Z,Draft Kings,161.5,-5.5
+2027-01-02T03:00:35Z,20270102,Grambling,Grambling Tigers,Grambling,Prairie View A&M,Prairie View A&M Panthers,Prairie View,2027-01-02T22:30:00Z,Draft Kings,145.5,4.5
+2027-01-02T03:00:35Z,20270102,Texas A&M-Corpus Christi,Texas A&M-Corpus Christi Islanders,Texas A&M-CC,UT Rio Grande Valley,UT Rio Grande Valley Vaqueros,UT Rio Grande,2027-01-02T22:30:00Z,Draft Kings,143.5,-2.5
+2027-01-02T03:00:35Z,20270102,SE Louisiana,SE Louisiana Lions,SE Louisiana,Stephen F. Austin,Stephen F. Austin Lumberjacks,SF Austin,2027-01-02T22:30:00Z,Draft Kings,146.5,-11.5
+2027-01-02T03:00:35Z,20270102,Nicholls,Nicholls Colonels,Nicholls,East Texas A&M,East Texas A&M Lions,East Texas A&M,2027-01-02T23:00:00Z,Draft Kings,147.5,-5.5
+2027-01-02T03:00:35Z,20270102,Northeastern,Northeastern Huskies,Northeastern,UNC Wilmington,UNC Wilmington Seahawks,UNC Wilmington,2027-01-03T00:00:00Z,Draft Kings,156.5,-12.5
+2027-01-02T03:00:35Z,20270102,Illinois,Illinois Fighting Illini,Illinois,Wisconsin,Wisconsin Badgers,Wisconsin,2027-01-03T01:00:00Z,Draft Kings,166.5,13.5
+2027-01-02T03:00:35Z,20270102,Lamar,Lamar Cardinals,Lamar,McNeese,McNeese Cowboys,McNeese,2027-01-03T01:00:00Z,Draft Kings,162.5,-9.5
+2027-01-02T03:00:35Z,20270102,Florida Gulf Coast,Florida Gulf Coast Eagles,FGCU,Little Rock,Little Rock Trojans,Little Rock,2027-01-03T01:00:00Z,Draft Kings,152.5,-3.5
