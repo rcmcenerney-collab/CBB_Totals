@@ -759,3 +759,39 @@ ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,
 2027-01-02T15:20:25Z,20270102,Northern Colorado,Northern Colorado Bears,N Colorado,Montana State,Montana State Bobcats,Montana St,2027-01-03T01:00:00Z,DraftKings,153.5,-13.5
 2027-01-02T15:20:25Z,20270102,Auburn,Auburn Tigers,Auburn,Texas A&M,Texas A&M Aggies,Texas A&M,2027-01-03T01:30:00Z,DraftKings,164.5,-4.5
 2027-01-02T15:20:25Z,20270102,Cal State Bakersfield,Cal State Bakersfield Roadrunners,Bakersfield,Sacramento State,Sacramento State Hornets,Sacramento St,2027-01-03T03:00:00Z,DraftKings,151.5,-1.5
+2027-01-02T15:40:17Z,20270102,Arizona,Arizona Wildcats,Arizona,Iowa State,Iowa State Cyclones,Iowa State,2027-01-02T17:00:00Z,DraftKings,150.5,-3.5
+2027-01-02T15:40:17Z,20270102,Texas Tech,Texas Tech Red Raiders,Texas Tech,Cincinnati,Cincinnati Bearcats,Cincinnati,2027-01-02T17:00:00Z,DraftKings,138.5,-1.5
+2027-01-02T15:40:17Z,20270102,Kansas State,Kansas State Wildcats,Kansas St,Baylor,Baylor Bears,Baylor,2027-01-02T17:00:00Z,DraftKings,154.5,-14.5
+2027-01-02T15:40:17Z,20270102,Rutgers,Rutgers Scarlet Knights,Rutgers,Purdue,Purdue Boilermakers,Purdue,2027-01-02T17:00:00Z,DraftKings,149.5,-8.5
+2027-01-02T15:40:17Z,20270102,Ohio State,Ohio State Buckeyes,Ohio State,Iowa,Iowa Hawkeyes,Iowa,2027-01-02T17:00:00Z,DraftKings,140.5,-3.5
+2027-01-02T15:40:17Z,20270102,Seton Hall,Seton Hall Pirates,Seton Hall,Xavier,Xavier Musketeers,Xavier,2027-01-02T17:00:00Z,DraftKings,140.5,-7.5
+2027-01-02T15:40:17Z,20270102,Georgia Tech,Georgia Tech Yellow Jackets,Georgia Tech,Syracuse,Syracuse Orange,Syracuse,2027-01-02T17:00:00Z,DraftKings,146.5,-16.5
+2027-01-02T15:40:17Z,20270102,New Hampshire,New Hampshire Wildcats,New Hampshire,UMass Lowell,UMass Lowell River Hawks,UMass Lowell,2027-01-02T17:00:00Z,DraftKings,138.5,-6.5
+2027-01-02T15:40:17Z,20270102,Towson,Towson Tigers,Towson,Campbell,Campbell Fighting Camels,Campbell,2027-01-02T17:00:00Z,DraftKings,140.5,-2.5
+2027-01-02T15:40:17Z,20270102,Duquesne,Duquesne Dukes,Duquesne,VCU,VCU Rams,VCU,2027-01-02T17:30:00Z,DraftKings,146.5,-14.5
+2027-01-02T15:40:17Z,20270102,Georgia,Georgia Bulldogs,Georgia,Ole Miss,Ole Miss Rebels,Ole Miss,2027-01-02T18:00:00Z,DraftKings,150.5,-8.5
+2027-01-02T15:40:17Z,20270102,Colgate,Colgate Raiders,Colgate,Lafayette,Lafayette Leopards,Lafayette,2027-01-02T18:00:00Z,DraftKings,142.5,3.5
+2027-01-02T15:40:17Z,20270102,Mercyhurst,Mercyhurst Lakers,Mercyhurst,New Haven,New Haven Chargers,New Haven,2027-01-02T18:00:00Z,DraftKings,128.5,3.5
+2027-01-02T15:40:17Z,20270102,Le Moyne,Le Moyne Dolphins,Le Moyne,Long Island University,Long Island University Sharks,Long Island,2027-01-02T18:00:00Z,DraftKings,139.5,-2.5
+2027-01-02T15:40:17Z,20270102,Clemson,Clemson Tigers,Clemson,NC State,NC State Wolfpack,NC State,2027-01-02T18:00:00Z,DraftKings,139.5,-7.5
+2027-01-02T15:40:17Z,20270102,NJIT,NJIT Highlanders,NJIT,UMBC,UMBC Retrievers,UMBC,2027-01-02T18:00:00Z,DraftKings,142.5,-4.5
+2027-01-02T15:40:17Z,20270102,Louisiana,Louisiana Ragin' Cajuns,Louisiana,Georgia State,Georgia State Panthers,Georgia St,2027-01-02T18:00:00Z,DraftKings,132.5,-6.5
+2027-01-02T15:40:17Z,20270102,UL Monroe,UL Monroe Warhawks,UL Monroe,Coastal Carolina,Coastal Carolina Chanticleers,Coastal,2027-01-02T18:00:00Z,DraftKings,146.5,-9.5
+2027-01-02T15:40:17Z,20270102,South Alabama,South Alabama Jaguars,South Alabama,App State,App State Mountaineers,App State,2027-01-02T18:00:00Z,DraftKings,134.5,-5.5
+2027-01-02T15:40:17Z,20270102,VMI,VMI Keydets,VMI,Western Carolina,Western Carolina Catamounts,W Carolina,2027-01-02T18:00:00Z,DraftKings,148.5,-7.5
+2027-01-02T15:40:17Z,20270102,Chattanooga,Chattanooga Mocs,Chattanooga,The Citadel,The Citadel Bulldogs,The Citadel,2027-01-02T18:00:00Z,DraftKings,145.5,6.5
+2027-01-02T15:40:17Z,20270102,West Virginia,West Virginia Mountaineers,West Virginia,Kansas,Kansas Jayhawks,Kansas,2027-01-02T18:30:00Z,DraftKings,146.5,-8.5
+2027-01-02T15:40:17Z,20270102,USC,USC Trojans,USC,Indiana,Indiana Hoosiers,Indiana,2027-01-02T19:00:00Z,DraftKings,153.5,-6.5
+2027-01-02T15:40:17Z,20270102,UTSA,UTSA Roadrunners,UTSA,Temple,Temple Owls,Temple,2027-01-02T19:00:00Z,DraftKings,151.5,-9.5
+2027-01-02T15:40:17Z,20270102,Washington,Washington Huskies,Washington,Michigan,Michigan Wolverines,Michigan,2027-01-02T19:00:00Z,DraftKings,160.5,-13.5
+2027-01-02T15:40:17Z,20270102,South Carolina,South Carolina Gamecocks,South Carolina,LSU,LSU Tigers,LSU,2027-01-02T20:30:00Z,DraftKings,149.5,-12.5
+2027-01-02T15:40:17Z,20270102,Maryland Eastern Shore,Maryland Eastern Shore Hawks,MD Eastern,Morgan State,Morgan State Bears,Morgan St,2027-01-02T21:00:00Z,DraftKings,135.5,-7.5
+2027-01-02T15:40:17Z,20270102,Utah,Utah Utes,Utah,UCF,UCF Knights,UCF,2027-01-02T21:00:00Z,DraftKings,148.5,-10.5
+2027-01-02T15:40:17Z,20270102,Delaware State,Delaware State Hornets,Delaware St,Coppin State,Coppin State Eagles,Coppin St,2027-01-02T21:30:00Z,DraftKings,134.5,-1.5
+2027-01-02T15:40:17Z,20270102,Tennessee State,Tennessee State Tigers,Tennessee St,Eastern Illinois,Eastern Illinois Panthers,E Illinois,2027-01-02T21:30:00Z,DraftKings,146.5,12.5
+2027-01-02T15:40:17Z,20270102,Southern,Southern Jaguars,Southern,Texas Southern,Texas Southern Tigers,Texas Southern,2027-01-02T22:00:00Z,DraftKings,156.5,-3.5
+2027-01-02T15:40:17Z,20270102,North Florida,North Florida Ospreys,North Florida,Tarleton State,Tarleton State Texans,Tarleton St,2027-01-02T22:00:00Z,DraftKings,161.5,-3.5
+2027-01-02T15:40:17Z,20270102,Grambling,Grambling Tigers,Grambling,Prairie View A&M,Prairie View A&M Panthers,Prairie View,2027-01-02T22:30:00Z,DraftKings,143.5,3.5
+2027-01-02T15:40:17Z,20270102,Texas A&M-Corpus Christi,Texas A&M-Corpus Christi Islanders,Texas A&M-CC,UT Rio Grande Valley,UT Rio Grande Valley Vaqueros,UT Rio Grande,2027-01-02T22:30:00Z,DraftKings,141.5,-2.5
+2027-01-02T15:40:17Z,20270102,Nicholls,Nicholls Colonels,Nicholls,East Texas A&M,East Texas A&M Lions,East Texas A&M,2027-01-02T23:00:00Z,DraftKings,149.5,-6.5
+2027-01-02T15:40:17Z,20270102,Loyola Marymount,Loyola Marymount Lions,LMU,Seattle U,Seattle U Redhawks,Seattle U,2027-01-03T03:00:00Z,DraftKings,143.5,-12.5
