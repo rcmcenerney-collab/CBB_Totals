@@ -293,3 +293,26 @@ ts_utc,date,away_loc,away_name,away_short,home_loc,home_name,home_short,tip_utc,
 2027-01-02T02:12:38Z,20270102,Denver,Denver Pioneers,Denver,San Francisco,San Francisco Dons,San Francisco,2027-01-03T00:00:00Z,Draft Kings,138.5,-9.5
 2027-01-02T02:12:38Z,20270102,Illinois,Illinois Fighting Illini,Illinois,Wisconsin,Wisconsin Badgers,Wisconsin,2027-01-03T01:00:00Z,Draft Kings,167.5,13.5
 2027-01-02T02:20:35Z,20270102,Miami,Miami Hurricanes,Miami,Pittsburgh,Pittsburgh Panthers,Pitt,2027-01-02T19:00:00Z,Draft Kings,151.5,5.5
+2027-01-02T02:40:17Z,20270102,Ohio State,Ohio State Buckeyes,Ohio State,Iowa,Iowa Hawkeyes,Iowa,2027-01-02T17:00:00Z,DraftKings,141.5,-3.5
+2027-01-02T02:40:17Z,20270102,Colgate,Colgate Raiders,Colgate,Lafayette,Lafayette Leopards,Lafayette,2027-01-02T18:00:00Z,DraftKings,140.5,4.5
+2027-01-02T02:40:17Z,20270102,Mercyhurst,Mercyhurst Lakers,Mercyhurst,New Haven,New Haven Chargers,New Haven,2027-01-02T18:00:00Z,DraftKings,128.5,5.5
+2027-01-02T02:40:17Z,20270102,Le Moyne,Le Moyne Dolphins,Le Moyne,Long Island University,Long Island University Sharks,Long Island,2027-01-02T18:00:00Z,DraftKings,140.5,-1.5
+2027-01-02T02:40:17Z,20270102,NJIT,NJIT Highlanders,NJIT,UMBC,UMBC Retrievers,UMBC,2027-01-02T18:00:00Z,DraftKings,141.5,-3.5
+2027-01-02T02:40:17Z,20270102,North Carolina Central,North Carolina Central Eagles,NC Central,Norfolk State,Norfolk State Spartans,Norfolk St,2027-01-02T19:00:00Z,DraftKings,142.5,-7.5
+2027-01-02T02:40:17Z,20270102,UT Arlington,UT Arlington Mavericks,UT Arlington,Stetson,Stetson Hatters,Stetson,2027-01-02T19:00:00Z,DraftKings,158.5,-1.5
+2027-01-02T02:40:17Z,20270102,Eastern Kentucky,Eastern Kentucky Colonels,E Kentucky,Queens University,Queens University Royals,Queens,2027-01-02T19:00:00Z,DraftKings,162.5,-11.5
+2027-01-02T02:40:17Z,20270102,Washington,Washington Huskies,Washington,Michigan,Michigan Wolverines,Michigan,2027-01-02T19:00:00Z,DraftKings,161.5,-12.5
+2027-01-02T02:40:17Z,20270102,Holy Cross,Holy Cross Crusaders,Holy Cross,American University,American University Eagles,American,2027-01-02T19:00:00Z,DraftKings,142.5,-13.5
+2027-01-02T02:40:17Z,20270102,Bucknell,Bucknell Bison,Bucknell,Navy,Navy Midshipmen,Navy,2027-01-02T19:00:00Z,DraftKings,131.5,-1.5
+2027-01-02T02:40:17Z,20270102,Wagner,Wagner Seahawks,Wagner,Stonehill,Stonehill Skyhawks,Stonehill,2027-01-02T19:00:00Z,DraftKings,127.5,-1.5
+2027-01-02T02:40:17Z,20270102,Central Connecticut,Central Connecticut Blue Devils,C Connecticut,Chicago State,Chicago State Cougars,Chicago St,2027-01-02T19:00:00Z,DraftKings,128.5,-1.5
+2027-01-02T02:40:17Z,20270102,Vermont,Vermont Catamounts,Vermont,Binghamton,Binghamton Bearcats,Binghamton,2027-01-02T19:00:00Z,DraftKings,136.5,8.5
+2027-01-02T02:40:17Z,20270102,Ball State,Ball State Cardinals,Ball State,Massachusetts,Massachusetts Minutemen,UMass,2027-01-02T19:00:00Z,DraftKings,143.5,-8.5
+2027-01-02T02:40:17Z,20270102,Bethune-Cookman,Bethune-Cookman Wildcats,Bethune,Florida A&M,Florida A&M Rattlers,Florida A&M,2027-01-02T20:30:00Z,DraftKings,141.5,16.5
+2027-01-02T02:40:17Z,20270102,Maryland Eastern Shore,Maryland Eastern Shore Hawks,MD Eastern,Morgan State,Morgan State Bears,Morgan St,2027-01-02T21:00:00Z,DraftKings,137.5,-7.5
+2027-01-02T02:40:17Z,20270102,Maine,Maine Black Bears,Maine,Bryant,Bryant Bulldogs,Bryant,2027-01-02T21:00:00Z,DraftKings,132.5,-8.5
+2027-01-02T02:40:17Z,20270102,George Mason,George Mason Patriots,George Mason,Rhode Island,Rhode Island Rams,Rhode Island,2027-01-02T21:30:00Z,DraftKings,138.5,4.5
+2027-01-02T02:40:17Z,20270102,South Carolina State,South Carolina State Bulldogs,SC State,Howard,Howard Bison,Howard,2027-01-02T21:30:00Z,DraftKings,147.5,-12.5
+2027-01-02T02:40:17Z,20270102,Army,Army Black Knights,Army,Loyola Maryland,Loyola Maryland Greyhounds,Loyola MD,2027-01-02T22:00:00Z,DraftKings,137.5,4.5
+2027-01-02T02:40:17Z,20270102,UC Irvine,UC Irvine Anteaters,UC Irvine,Cal State Fullerton,Cal State Fullerton Titans,Fullerton,2027-01-03T00:00:00Z,DraftKings,158.5,2.5
+2027-01-02T02:40:17Z,20270102,Auburn,Auburn Tigers,Auburn,Texas A&M,Texas A&M Aggies,Texas A&M,2027-01-03T01:30:00Z,DraftKings,164.5,-4.5
